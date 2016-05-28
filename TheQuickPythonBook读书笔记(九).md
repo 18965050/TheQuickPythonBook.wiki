@@ -74,8 +74,11 @@ _g()函数和_b都不能通过这种方式访问. 但他们可以通过 `<模块
 
 ### Scope Rule
 Python 对象查找规则是: local(nonlocal)-->global-->__builtins__.
+
 local namespace对应当前的模块, 函数,对象等等
+
 global namespace对应其他模块, 交互的session等等
+
 __builtin__ namespace对应 `__builtin__.py` 模块, 里面有(len, min, max, int,float, long, list, tuple, cmp, range str)等内建的对象
 
 ![scope-rule](attachment/img/9/scope-rule.png)
