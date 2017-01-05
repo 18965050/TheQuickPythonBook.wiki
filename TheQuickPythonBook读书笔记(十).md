@@ -50,7 +50,7 @@
 
 - os.path.join(path,*paths): 路径连接 
 
-- os.path.split(path): 返回两个元素的tuple, 第一个是路径, 第二个时basename
+- os.path.split(path): 返回两个元素的tuple, 第一个是路径, 第二个是basename
 
 - os.path.basename(path)
 
