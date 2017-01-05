@@ -63,7 +63,7 @@ python中, 对类方法添加@staticmethod 装饰头, 可将此方法变为静�
 - 静态方法没有self参数
 - 静态方法通过类名直接调用
 
-	```
+	```python
 	"""circle module: contains the Circle class."""
 	class Circle:
 	    """Circle class"""
@@ -92,7 +92,7 @@ python中, 对类方法添加@classmethod 装饰头, 可将此方法变为类方
 - 类方法第一个参数代表类(cls)
 - 类方法通过类名直接调用
 
-	```
+	```python
 	"""circle module: contains the Circle class."""
 	class Circle:
 	    """Circle class"""
@@ -136,7 +136,7 @@ class Shape:
         self.y = y
 ```
 
-当子类的属性不存在时, 会引用父类的属性. 但但子类的属性存在时, 此属性就和父类同名的属性没有任何关系了.
+当子类的属性不存在时, 会引用父类的属性. 但当子类的属性存在时, 此属性就和父类同名的属性没有任何关系了.
 ```
 class P:
     z="hello"
@@ -165,9 +165,11 @@ print(P.z)		#hello
 class Temperature:
     def __init__(self):
         self._temp_fahr = 0
+
     @property
     def temp(self):
         return (self._temp_fahr - 32) * 5/9
+
     @temp.setter
     def temp(self, new_temp):
         self._temp_fahr = new_temp * 9/5 + 32
@@ -185,7 +187,7 @@ print(t.temp)
 python中多重继承分为新式类和经典类.python2.2版本前为经典类(类不需要继承object).后退出了新式类的概念(类需要继承object),即mro.目前只有在python2.2~2.7版本中既支持经典类,又支持新式类.
 - 经典类遍历流程为从左到右, 深度优先. 存在的问题是会绕过子类方法的覆盖. 
 
-	```
+	```python
     class A():
 	    def foo1(self):
 	        print "A"
@@ -207,7 +209,7 @@ python中多重继承分为新式类和经典类.python2.2版本前为经典类(
 
 - 新式类采用mro C3算法.注意此算法不同于广度优先算法(核心是从左到右, 先深度优先, 遇到共同基类时才进行广度).
 
-	```
+	```python
 	class A(object):pass
 	class B(A):pass
 	class C(B):pass
