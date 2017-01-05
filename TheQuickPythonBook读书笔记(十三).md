@@ -1,6 +1,6 @@
 ## Regex
 
-```
+```python
 import re
 regexp = re.compile("hello")
 count = 0
@@ -14,7 +14,7 @@ print(count)
 
 ### raw string
 Python中, raw string是指r或R为前缀的string. raw string不会对字符串中的特殊字符(\t, \n等)进行处理. 比如:
-```
+```python
 r"Hello"
 r"""\tTo be\n\tor not to be"""
 r'Goodbye'
@@ -26,7 +26,7 @@ r'''12345'''
 ## Package
 package对应目录, 里面包括很多模块(文件). 
 
-当package被加载时, package目录下的__init__.py文件会被执行
+当package被加载时, package目录下的`__init__.py`文件会被执行
 
 对package中对象的引入有两种方式:
 - 通过 `import <parckageName>.<subpackName>...<moduleName>` 这种方式, 这样在具体使用模块对象时前面还需带入前缀
@@ -49,16 +49,16 @@ from . n2 import h      #同级目录n2
 ```
 这种方式有个限制. 就是对于module文件中有判断__name__是否为__main__时, 此判断会失效. 
 
-__init__.py文件的作用:
+`__init__.py`文件的作用:
 
 - 用于区分这是个python package还是个目录
 
 - 起一些特殊的限制作用. 比如:
-	- __all__: 这个专门用于 `from <packageName>... import *` 语句中, 会将__all__中定义的包或模块加载进来. 如果不定义,则什么也不做
+	- `__all__`: 这个专门用于 `from <packageName>... import *` 语句中, 会将__all__中定义的包或模块加载进来. 如果不定义,则什么也不做
 
 ## 数据类型即为对象
 Python中任何类型都来自于type
-```
+```python
 print(type(5))		#int
 print(int)			#int
 res=type(5)
@@ -69,7 +69,7 @@ print(type(res))	#type
 - `__bases__`: 用在类上, 返回直接父类
 - `__name__`: 用在类上, 返回类名称string表示
 
-```
+```python
 class A:
     pass
 
@@ -91,11 +91,11 @@ print(D.__name__)				#D
 ```
 
 
-- isinstance(ins, cls): 判断ins是否为cls的对象
+- isinstance(ins, cls): 判断ins是否为cls的对象,包括父类
 
 - issubclass(cls1,cls2): 判断cls1是否为cls2的子类
 
-```
+```python
 class C:
     pass
 
@@ -128,8 +128,8 @@ print(issubclass(e.__class__,D))	#True
 
 ##高级对象特性
 - 特定方法
-	- __str(self)__: 类似于Java的toString()方法
-	- __getitem__(self, index)/__setitem(self, index, ele): 将对象包装成具有数组访问的特性. x[index]会触发 `__getitem__()` 方法调用, x[index]=var 会触发 `__setitem__()` 方法调用
+	- `__str(self)__`: 类似于Java的toString()方法
+	- `__getitem__(self, index)/__setitem(self, index, ele)`: 将对象包装成具有数组访问的特性. x[index]会触发 `__getitem__()` 方法调用, x[index]=var 会触发 `__setitem__()` 方法调用
 
 
 ### metaclass
