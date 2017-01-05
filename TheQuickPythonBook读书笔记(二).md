@@ -8,8 +8,8 @@ Number类型包括Integer, Float, Double, Complex Number(复数), Boolean(False:
 运算符包括: +, -, *, /(除), //(整除), **(求幂), %(取模)
 
 内建函数:
-- round: 取整
--ceil: 比参数大的最小整数值(需引入math包)
+- round: 取整(四舍五入)
+- ceil: 比参数大的最小整数值(需引入math包)
 
 #### list(列表)
 list使用[]来进行表示, 内部元素可以不同类型
@@ -17,9 +17,13 @@ list使用[]来进行表示, 内部元素可以不同类型
 list中元素遍历可以从前到后, 也可以从后到前. 比如:x[0]代表第一个元素, x[-1]获取最后一个元素, x[-2]获取倒数第二个元素
 
 list元素范围获取通过 list[begin:end]这种方式获取. 注意:
+
 1. begin包含, 但end不包含
+
 2. 正数索引从头开始, 负数索引从尾开始
+
 3. 不管begin,end索引是正数还是负数, 范围计算都是从begin到end的范围.
+
 4. [:]代表截取整个list
 
 举例: 
@@ -53,7 +57,7 @@ string也是不可变类.
 #### dict(字典)
 dict使用{}表示. 比如: {1: "one", 2: "two"}
 
-dict的可以要求可以hash, 且一定是不可变类. 因此, list不能作为dict的key
+dict的key要求可以hash, 且一定是不可变类. 因此, list不能作为dict的key
 
 #### set
 set是无序的,不可重复的元素集合. 使用{}来表示. 比如: {1,2,3}
@@ -117,7 +121,7 @@ def funct2(x, y=1, z):  #error: 默认参数要从最后一个开始
     return x + 2 * y + z ** 2
 ```
 
-形参中 *val 类似于Java中的 varargs..., 代表多余的可变参数 **<font color='red'>list (注意: 不是tuple)</font>** ; **val代表多余的可变dict参数. 比如:
+形参中 `*val` 类似于Java中的 varargs..., 代表多余的可变参数list (注意: 不是tuple) ; `**val`代表多余的可变dict参数. 比如:
 ```
 >>> def funct3(x, y=1, z=1, *tup):
 >>>     print((x, y, z) + tup)
