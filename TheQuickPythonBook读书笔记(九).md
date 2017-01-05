@@ -34,7 +34,7 @@ Python提供了三种方式来设置模块路径:
 - 使用.pth文件定义模块路径(推荐)
 
 ### 私有变量
-通过`from ... import ...`这种方式只能引入public对象. 比如如下的例子:
+通过`from ... import *`这种方式只能引入public对象. 比如如下的例子:
 ```
 #定义在modtest.py文件中
 """modtest: our test module"""
