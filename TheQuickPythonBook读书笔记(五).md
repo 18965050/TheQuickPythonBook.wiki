@@ -13,7 +13,7 @@ Python3中默认使用的字符集为Unicode, Python2默认使用的字符集为
 ![string常用方法](attachment/img/5/string-method.png)
 
 
-repr()和str(), 这两个全局方法都是返回对象的字符串表达. 前者是正式的字符串表达(formal string representation), 后者是否非正规的(informal string representation). 
+repr()和str(), 这两个全局方法都是返回对象的字符串表达. 前者是正式的字符串表达(formal string representation), 后者是非正规的(informal string representation). 
 
 格式化: 使用format()方法
 ```

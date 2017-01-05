@@ -9,7 +9,7 @@ list index从0开始, n-1代表最后一个元素. 也可以从最后一个元�
 x=[1,]
 y=['a','b']
 
-print(x+y)  #加好用于list操作
+print(x+y)  #加号用于list操作
 [1, 'a', 'b']
 
 x.append(y) #append用于数组元素操作
