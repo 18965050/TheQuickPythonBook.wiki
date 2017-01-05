@@ -64,8 +64,10 @@ for x, y in somelist:
 comprehension: 
 格式:
 ```
+# 返回list
 new_list = [expression for variable in old_list if expression]
 
+#返回dict
 new_dict = {expression:expression for variable in list if expression}
 ```
 
