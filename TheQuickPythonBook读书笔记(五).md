@@ -48,3 +48,8 @@ repr()和str(), 这两个全局方法都是返回对象的字符串表达. 前�
 
 ## byte
 
+## 推荐阅读
+**关于python2和3在字符编码处理的区别, 推荐如下两篇文章: **
+[PYTHON编码的前世今生](http://python.jobbole.com/86578/ "PYTHON编码的前世今生")
+
+[Python2和Python3之间关于字符串编码处理的差别](http://blog.csdn.net/yanghuan313/article/details/63262477 "Python2和Python3之间关于字符串编码处理的差别")
