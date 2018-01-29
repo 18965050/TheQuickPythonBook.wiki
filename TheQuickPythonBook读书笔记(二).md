@@ -121,7 +121,7 @@ def funct2(x, y=1, z):  #error: 默认参数要从最后一个开始
     return x + 2 * y + z ** 2
 ```
 
-形参中 `*val` 类似于Java中的 varargs..., 代表多余的可变参数tuple(注意: 不是list) ; `**val`代表多余的可变dict参数. 比如:
+形参中 `*val` 类似于Java中的 varargs..., 代表多余的可变参数list(注意: 不是tuple) ; `**val`代表多余的可变dict参数. 比如:
 ```
 >>> def funct3(x, y=1, z=1, *tup):
 >>>     print((x, y, z) + tup)
