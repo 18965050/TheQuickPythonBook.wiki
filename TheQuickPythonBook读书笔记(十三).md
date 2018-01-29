@@ -126,7 +126,7 @@ print(issubclass(e.__class__,D))	#True
 ### Duck Type
 `if it walks like a duck and quacks like a duck, it probably is a duck`
 
-##高级对象特性
+## 高级对象特性
 - 特定方法
 	- `__str(self)__`: 类似于Java的toString()方法
 	- `__getitem__(self, index)/__setitem(self, index, ele)`: 将对象包装成具有数组访问的特性. x[index]会触发 `__getitem__()` 方法调用, x[index]=var 会触发 `__setitem__()` 方法调用
